@@ -1,0 +1,15 @@
+[project]
+name = "login-app"
+version = "1.0.0"
+description = "Login app built with Flet"
+requires-python = ">=3.10"
+dependencies = ["flet"]
+
+[tool.flet]
+org = "com.example"
+product = "Login App"
+company = "Me"
+copyright = "Copyright (C) 2026"
+
+[tool.flet.app]
+path = "src"
